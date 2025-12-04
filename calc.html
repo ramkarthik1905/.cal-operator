@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>Document</title>
+    </head>
+</html>
+
+<body>
+    <style>
+        
+        .container div{
+            background-color: whitesmoke;
+            border : 2px solid wheat;
+            padding : 10px;
+            font-size: 30px;
+            text-align: center;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: auto auto auto auto;}
+
+        .cont{
+            background-color: black;
+        }
+        .box{
+            width: 100%;
+            height: 50px;
+        }
+    </style>
+    
+    <div class="cont">
+        <textarea id="display"></textarea>
+    <div class="container">
+    
+        <button>(</button>
+        <button>)</button>
+        <button>%</button>
+        <button>-></button>
+        <button onclick="enter1()" id="one">1</button>
+        <button onclick="enter2()" id="two">2</button>
+        <button onclick="enter3()" id="three">3</button>
+        <button>/</button>
+        <button onclick="enter4()" id="four">4</button>
+        <button onclick="enter5()" id="five">5</button>
+        <button onclick="enter6()" id="six">6</button>
+        <button>*</button>
+        <button onclick="enter7()" id="seven">7</button>
+        <button onclick="enter8()" id="eight">8</button>
+        <button onclick="enter9()" id="nine">9</button>
+        <button>-</button>
+        <button onclick="enter0()" id="zero">0</button>
+        <button>.</button>
+        <button>=</button>
+        <button>+</button>
+    
+    </div>
+    </div>
+
+</body>

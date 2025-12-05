@@ -29,37 +29,39 @@
             height: 50px;
         }
         .display{
-            height: auto;
-            width: auto;
+            width: 97%;
+            padding: 20px;
+            font-size: 2em;
+            text-align: right;
+            
+            color: #fff;
+            border: none;
         }
     </style>
     
     <div class="cont">
-        <input type="text" placeholder="0"></input>
+        <input type="text" class="display" disabled></input>
     <div class="container">
-    
-        <button>(</button>
-        <button>)</button>
-        <button>%</button>
-        <button>-></button>
-        <button onclick="enter1()" id="one">1</button>
-        <button onclick="enter2()" id="two">2</button>
-        <button onclick="enter3()" id="three">3</button>
-        <button>/</button>
-        <button onclick="enter4()" id="four">4</button>
-        <button onclick="enter5()" id="five">5</button>
-        <button onclick="enter6()" id="six">6</button>
-        <button>*</button>
-        <button onclick="enter7()" id="seven">7</button>
-        <button onclick="enter8()" id="eight">8</button>
-        <button onclick="enter9()" id="nine">9</button>
-        <button>-</button>
-        <button onclick="enter0()" id="zero">0</button>
-        <button>.</button>
-        <button>=</button>
-        <button>+</button>
+            <button class="operator" data-operator="clear">C</button>
+            <button class="operator" data-operator="/">/</button>
+            <button class="operator" data-operator="*">*</button>
+            <button class="operator" data-operator="-">-</button>
+            <button class="number">7</button>
+            <button class="number">8</button>
+            <button class="number">9</button>
+            <button class="operator" data-operator="+">+</button>
+            <button class="number">4</button>
+            <button class="number">5</button>
+            <button class="number">6</button>
+            <button class="equals" data-operator="=">=</button>
+            <button class="number">1</button>
+            <button class="number">2</button>
+            <button class="number">3</button>
+            <button class="number zero">0</button>
+            <button class="number" data-operator=".">.</button>
+        
     
     </div>
     </div>
-
+    <script src="calc.js"></script>
 </body>
